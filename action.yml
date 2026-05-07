@@ -16,7 +16,7 @@ inputs:
 
 runs:
   using: "docker"
-  image: "docker://ghcr.io/bjarnerentz/central-cyclone:0.9.0"
+  image: "docker://ghcr.io/bjarnerentz/central-cyclone:1.4.0"
   args:
     - "--config"
     - ${{ inputs.config-file }}
